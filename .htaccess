@@ -1,0 +1,9 @@
+# Root .htaccess - protect sensitive directories only.
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Block direct access to app/, config/, database/, views/
+    RewriteRule ^(app|config|database|views)(/|$) - [F,L]
+</IfModule>

@@ -1,3 +1,4 @@
+<img width="1054" height="851" alt="LOGO2" src="https://github.com/user-attachments/assets/0a4ee358-77ae-498d-8009-48246f28cfb6" />
 # BoNotes
 
 **BoNotes: A Web-Based Notes Management System**
